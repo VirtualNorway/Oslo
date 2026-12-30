@@ -1,0 +1,95 @@
+{
+ "about": "Setra borettslag at Hovseter. A recipe: the builder turns it into simplified buildings. Edit the numbers here and rebuild the tile.",
+ "axes": "Metres. u runs along the building towards the north-north-east, v across it towards the east-south-east, from the origin in EPSG:25832. Heights are NN2000. Windows on the west and east sides are placed by u, on the south and north sides by v.",
+ "name": "Setra borettslag",
+ "status": "Built 1975–76, new facades 2019–21",
+ "review": "The project owner approved publishing this level of detail on 2026-12-30. The architects have not been asked.",
+ "note": "Setra borettslag. Size, roof heights and balcony positions are measured from Kartverket's height data. Windows, colours and materials are simplified from photos, used with the photographer's permission.",
+ "sources": [
+  {"what": "Roof heights, outline, balcony stacks and lift houses", "source": "Kartverket DOM1 and DTM1", "url": "https://hoydedata.no/", "licence": "CC BY 4.0"},
+  {"what": "Entrances", "source": "Kartverket, addresses", "url": "https://ws.geonorge.no/adresser/v1/", "licence": "CC BY 4.0"},
+  {"what": "Windows, colours, materials", "source": "Photos on the housing cooperative's website, used as reference with the photographer's permission. No photo is copied into the model", "url": "https://setrabrl.no/projects/facade/beforeandafter/"},
+  {"what": "Window sizes, balcony railings, wood behind the balconies, brick tiles on the ground floor", "source": "Setra borettslag", "url": "https://setrabrl.no/projects/facade/"},
+  {"what": "Hovseter designed by Rinnan og Tveten. One popular source, not confirmed for these blocks", "source": "Erlik", "url": "https://www.erlik.no/pa-hovseter-vant-idealismen-over-bilismen/"}
+ ],
+ "assumptions": [
+  "Floor height 2.65 m: the value that gives the same ground floor height, 2.9-3.0 m, in all five blocks.",
+  "Horizontal positions of windows are estimated from photos, within about 0.5 m. Balcony depth is 1.8 m on the low blocks and 2.0 m on the others.",
+  "Number 84: no photo of the east side or the north end. Windows on the east side are guessed, and the north end is left blank.",
+  "Number 68: the north half of the east side is assumed to follow the same rhythm as the south half.",
+  "Doors stand at the address points. Ground floor windows are approximate."
+ ],
+ "colours": {"wall": "#fbfbf8", "roof": "#a9a6a3", "brick": "#776b66", "dark": "#5b646c", "glass": "#7d95a8", "mint": "#c6e3dd", "slab": "#eceeed", "wood": "#c08a55", "door": "#98a2a9", "white": "#f2f3f1"},
+ "openings": {
+  "wide":   {"w": 1.67, "h": 1.37, "z": 0.95},
+  "tall":   {"w": 0.9,  "h": 2.05, "z": 0.27},
+  "slit":   {"w": 1.4,  "h": 0.4,  "z": 1.75},
+  "small":  {"w": 0.95, "h": 0.55, "z": 1.45},
+  "low":    {"w": 1.7,  "h": 1.4,  "z": -2.1},
+  "shop":   {"w": 2.6,  "h": 2.0,  "z": -2.6},
+  "ribbon": {"w": 5.0,  "h": 1.35, "z": -1.95},
+  "strip":  {"w": 5.0,  "h": 1.0,  "z": -4.4},
+  "door":   {"w": 1.3,  "h": 2.2,  "z": -2.85, "fill": "door"},
+  "garage": {"w": 4.2,  "h": 2.7,  "z": -8.1, "fill": "white"}
+ },
+ "types": {
+  "low": {
+   "floors": 4, "floor": 2.65, "parapet": 0.4, "u": [-23.65, 23.65], "v": [-5.35, 8.05], "depth": 1.8,
+   "west": {
+    "balconies": [[-23.4, -16.6, 1], [-14.5, -1.05, 2], [1.1, 14.65, 2], [16.5, 23.4, 1]],
+    "canopies": [[-16.6, -14.5, 1.6], [-1.05, 1.1, 1.6], [14.65, 16.5, 1.6]],
+    "ground": [["door", -15.55], ["door", 0.02], ["door", 15.57]]
+   },
+   "east": {
+    "windows": [["tall", 22.45], ["wide", 21.0], ["wide", 18.5], ["wide", 15.4], ["wide", 13.15], ["wide", 10.5], ["tall", 9.1],
+                ["tall", 6.65], ["wide", 5.25], ["wide", 2.75], ["wide", -0.35], ["wide", -2.6], ["wide", -5.25], ["tall", -6.65],
+                ["tall", -9.1], ["wide", -10.5], ["wide", -13.0], ["wide", -16.1], ["wide", -18.35], ["wide", -21.0], ["tall", -22.45]],
+    "canopies": [[-23.65, 23.65, 1.4]], "posts": [-23.5, -17.4, -13.8, -7.9, -1.8, 1.8, 7.9, 13.8, 17.4, 23.5],
+    "ground": [["door", -15.6], ["door", 0], ["door", 15.6], ["low", -21], ["low", -11], ["low", -5.2], ["low", 4.8], ["low", 11], ["low", 20.6]]
+   },
+   "south": {"windows": [["small", 0.6], ["small", 4.4]]},
+   "north": {"windows": [["small", 0.6], ["small", 4.4]]},
+   "on_roof": [[-16.4, -15.3, 0, 1.1, 0.6], [-16.3, -15.4, 1.6, 2.5, 0.7], [-0.55, 0.55, 0, 1.1, 0.6], [-0.45, 0.45, 1.6, 2.5, 0.7], [15.0, 16.1, 0, 1.1, 0.6], [15.1, 16.0, 1.6, 2.5, 0.7]]
+  }
+ },
+ "buildings": [
+  {"name": "Hovseterveien 64", "n": [80718225, 142], "type": "low", "origin": [592296.65, 6646956.75], "bearing": 32.29, "top": 160.24, "v": [-6.28, 7.12]},
+  {"name": "Hovseterveien 66", "n": [80718233, 142], "type": "low", "origin": [592318.88, 6647010.14], "bearing": 31.06, "top": 164.84},
+  {"name": "Hovseterveien 82", "n": [80718241, 142], "type": "low", "origin": [592368.37, 6647013.95], "bearing": 29.52, "top": 162.29},
+  {"name": "Hovseterveien 84", "n": [80744447, 143], "origin": [592417.1, 6647009.6], "bearing": 29.97, "top": 172.92,
+   "floors": 8, "floor": 2.65, "parapet": 0.4, "u": [-18.9, 18.4], "v": [-9.7, 10.4], "depth": 2.0,
+   "west": {
+    "balconies": [[-16.6, -8.0, 2], [-4.35, 4.9, 2], [6.9, 16.05, 2]],
+    "windows": [["wide", 17.25], ["wide", 5.9], ["wide", -5.2], ["wide", -7.15], ["wide", -17.75]],
+    "canopies": [[-18.9, -16.4, 1.6], [-8.2, -4.2, 1.6], [4.7, 7.1, 1.6]],
+    "ground": [["door", -17.6], ["door", -8.7], ["door", -0.8], ["door", 5.8], ["door", 12.4], ["shop", -14.7], ["shop", -11.6], ["shop", -6.0], ["shop", -3.0], ["shop", 2.3], ["shop", 9.4], ["shop", 15.5]]
+   },
+   "east": {
+    "balconies": [[-16.95, -7.5, 2], [-3.8, 0.8, 1], [6.8, 16.0, 2]],
+    "windows": [["wide", 17.25], ["wide", 5.3], ["wide", 2.6], ["wide", -5.65], ["wide", -17.95]],
+    "ground": [["door", -6.6], ["low", -14], ["low", -10.5], ["low", -2], ["low", 4], ["low", 9], ["low", 13]]
+   },
+   "south": {"windows": [["small", -4.6], ["small", 4.6]], "ground": [["shop", -5]]},
+   "stair": {"at": [-20.2, -0.9], "radius": 1.15},
+   "on_roof": [[0.05, 5.25, 0, 8.7, 1.0, 3.2]]},
+  {"name": "Hovseterveien 68", "n": [80752288, 143], "origin": [592335.6, 6646946.9], "bearing": 32.23, "top": 171.26,
+   "floors": 8, "floor": 2.65, "parapet": 0.4, "u": [-34.1, 29.9], "v": [-9.0, 6.9], "depth": 2.0, "bottom": -8.3,
+   "west": {
+    "balconies": [[-29.65, -22.75, 1], [-18.7, -11.75, 1], [-3.55, 3.4, 1], [7.6, 14.4, 1], [18.35, 25.2, 1]],
+    "windows": [["tall", 28.9], ["wide", 27.45], ["tall", 17.5], ["slit", 15.9], ["tall", 6.8], ["wide", 5.35], ["tall", -4.3], ["wide", -5.75], ["wide", -9.55], ["tall", -11.0], ["slit", -19.8], ["tall", -21.6], ["tall", -30.4], ["wide", -31.85]],
+    "canopies": [[14.4, 18.3, 1.7], [3.4, 7.6, 1.7], [-11.75, -3.55, 1.7], [-22.75, -18.7, 1.7]],
+    "ground": [["door", 23.0], ["door", 16.6], ["door", 11.3], ["door", 5.1], ["door", -0.2], ["door", -6.9], ["door", -11.9], ["door", -17.4], ["door", -25.1],
+               ["shop", 27.4], ["shop", 20.2], ["shop", 13.6], ["shop", 8.6], ["shop", 2.4], ["shop", -3.4], ["shop", -9.4], ["shop", -14.6], ["shop", -20.6], ["shop", -28.4], ["shop", -31.8]]
+   },
+   "east": {
+    "balconies": [[-29.65, -23.0, 1], [-18.8, -11.6, 1], [-3.6, 3.4, 1], [7.55, 14.5, 1], [18.4, 25.5, 1]],
+    "windows": [["wide", -32.2], ["tall", -30.75], ["tall", -22.0], ["wide", -20.55], ["tall", -10.8], ["wide", -9.35], ["wide", -5.95], ["tall", -4.5], ["wide", 4.8], ["tall", 6.25], ["tall", 15.3], ["wide", 16.75], ["tall", 26.3], ["wide", 27.75]],
+    "terraces": [[-11.6, -3.6]],
+    "ground": [["ribbon", -31.6, 4], ["ribbon", -27.8, 2.4], ["ribbon", -24.7, 2.6], ["ribbon", -20.8, 4], ["ribbon", -17.2, 2], ["ribbon", -11.8, 2.4], ["ribbon", -8.6, 4], ["ribbon", -3.6, 5], ["ribbon", 1.6, 3.6], ["low", 6.5], ["low", 10], ["low", 13.5], ["low", 18], ["low", 22], ["low", 26],
+               ["strip", -27, 6], ["strip", -20.7, 4], ["strip", -14.5, 6.6], ["strip", -7.4, 4.4], ["strip", -2, 4.4], ["garage", -14.2], ["garage", -4.6]]
+   },
+   "south": {"windows": [["wide", -3.4], ["tall", -2.0], ["tall", -0.1], ["wide", 1.3]], "ground": [["ribbon", -4.6, 2.6], ["ribbon", 2.4, 2.6]]},
+   "north": {"windows": [["wide", -3.4], ["tall", -2.0], ["tall", -0.1], ["wide", 1.3]], "ground": [["shop", -4], ["shop", 1.6]]},
+   "on_roof": [[-23.6, -18.05, -4.4, 2.95, 1.8, 3.5], [13.5, 19.0, -4.2, 2.95, 3.5, 1.8]]}
+ ]
+}

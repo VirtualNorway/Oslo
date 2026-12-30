@@ -1341,6 +1341,60 @@
      59.9472254
     ]
    ]
+  },
+  {
+   "name": "Shop at Hovseterveien 68",
+   "date": "2026-12-30",
+   "buildings": [
+    {
+     "ring": [
+      [
+       10.6539065,
+       59.9496209
+      ],
+      [
+       10.6535028,
+       59.9497481
+      ],
+      [
+       10.6532325,
+       59.9495333
+      ],
+      [
+       10.6533293,
+       59.9495006
+      ],
+      [
+       10.6532816,
+       59.9494051
+      ],
+      [
+       10.6535355,
+       59.9493265
+      ]
+     ],
+     "top": 151.1,
+     "n": [
+      80782977,
+      239
+     ],
+     "status": "Existing building, separated from its neighbour",
+     "note": "Plain volume. The detected outline had joined this shop with the apartment building beside it. Roof height measured from Kartverket's surface model."
+    }
+   ],
+   "method": "Outline from the detected shape, cut where the measured surface height (DOM1) drops from the apartment building to the shop roof. The apartment building is described in recipes/setra-borettslag.json.",
+   "sources": [
+    {
+     "what": "Heights and building number",
+     "source": "Kartverket DOM1, DTM1 and Matrikkelen",
+     "licence": "CC BY 4.0"
+    },
+    {
+     "what": "Outline",
+     "source": "Microsoft Global ML Building Footprints",
+     "licence": "CDLA-Permissive-2.0"
+    }
+   ]
   }
  ]
 }
