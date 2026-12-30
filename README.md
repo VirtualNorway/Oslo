@@ -2,7 +2,7 @@
 
 Oslo's buildings and map data for [Virtual Norway](https://github.com/VirtualNorway/VirtualNorway), an open 3D reconstruction of Norway.
 
-**[Open the Oslo demo](https://virtualnorway.github.io/VirtualNorway/)**
+**[Open the Oslo demo](https://virtualnorway.net/)**
 
 > **Status: first test.** This repository holds generated data for 16 km² of western Oslo, from Bogstad to Makrellbekken. No building has been modelled by hand yet, and there are no permanent building IDs.
 
