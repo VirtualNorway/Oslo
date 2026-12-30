@@ -29,12 +29,13 @@ The files are made by [`build_tiles.py`](https://github.com/VirtualNorway/Virtua
 
 ## Corrections
 
-[`changes.json`](changes.json) holds corrections that the builder applies every time: buildings newer than the map data, and outlines that are wrong. Each entry names its public sources. A corrected building has a status `s` and a note `t` in its tile.
+[`changes.json`](changes.json) holds corrections that the builder applies every time: buildings newer than the map data, and outlines that are wrong. Each entry names its public sources. A corrected building has a status `s` and a note `t` in its tile. A planned building that does not exist yet also has `f`.
 
 | Correction | Date |
 |---|---|
 | Nye Røa senter, under construction: plain volume from the municipality's approval. The demolished petrol station is removed | 2026-12-30 |
 | Existing Røa senter and its neighbours: ten parts with measured roof heights instead of one lump | 2026-12-30 |
+| Huseby Park, planned: plain volumes from the zoning plan adopted 18 November 2026. The old boarding school is removed | 2026-12-30 |
 
 ## Known weaknesses
 

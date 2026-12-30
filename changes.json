@@ -587,6 +587,760 @@
     "Kartverket, DOM1 and DTM1 (CC BY 4.0)",
     "Kartverket, building points (CC BY 4.0)"
    ]
+  },
+  {
+   "name": "Huseby Park (planned)",
+   "date": "2026-12-30",
+   "outlines": [
+    {
+     "at": [
+      10.6576787,
+      59.9473202
+     ],
+     "ring": null,
+     "why": "The former boarding school. It is to be demolished for Huseby Park."
+    },
+    {
+     "at": [
+      10.6579757,
+      59.9471728
+     ],
+     "ring": null,
+     "why": "Small detected outline inside the planned Hus F and its courtyard. It has no entry in the building register."
+    }
+   ],
+   "plot": [
+    [
+     10.6578358,
+     59.9471239
+    ],
+    [
+     10.6577195,
+     59.9475387
+    ],
+    [
+     10.657504,
+     59.947523
+    ],
+    [
+     10.6576204,
+     59.9471091
+    ]
+   ],
+   "buildings": [
+    {
+     "part": "Hus A, edges and ends",
+     "ring": [
+      [
+       10.6582432,
+       59.9469569
+      ],
+      [
+       10.6585358,
+       59.9469837
+      ],
+      [
+       10.6586102,
+       59.9471222
+      ],
+      [
+       10.6584883,
+       59.9472014
+      ],
+      [
+       10.6582395,
+       59.9471052
+      ],
+      [
+       10.6572043,
+       59.9470091
+      ],
+      [
+       10.6570549,
+       59.9470359
+      ],
+      [
+       10.6569822,
+       59.9470167
+      ],
+      [
+       10.6569344,
+       59.9469458
+      ],
+      [
+       10.6569788,
+       59.9468416
+      ]
+     ],
+     "top": 152.6,
+     "n": [
+      0,
+      146
+     ],
+     "planned": true,
+     "status": "Planned. Zoning adopted 18 November 2026",
+     "note": "Huseby Park, Hus A, edges and ends. Not built. Largest volume the adopted zoning plan allows, so the finished building may be smaller. Roof drawn 1 m below the height limit, because the top metre is reserved for technical installations and railings."
+    },
+    {
+     "part": "Hus A, main roof",
+     "ring": [
+      [
+       10.6570596,
+       59.946849
+      ],
+      [
+       10.6582432,
+       59.9469569
+      ],
+      [
+       10.6584403,
+       59.9469748
+      ],
+      [
+       10.658497,
+       59.9470784
+      ],
+      [
+       10.6584298,
+       59.9471224
+      ],
+      [
+       10.6582395,
+       59.9471052
+      ],
+      [
+       10.6572043,
+       59.9470091
+      ],
+      [
+       10.6571738,
+       59.9470146
+      ],
+      [
+       10.6570102,
+       59.9469997
+      ]
+     ],
+     "top": 156.1,
+     "n": [
+      0,
+      146
+     ],
+     "planned": true,
+     "status": "Planned. Zoning adopted 18 November 2026",
+     "note": "Huseby Park, Hus A, main roof. Not built. Largest volume the adopted zoning plan allows, so the finished building may be smaller. Roof drawn 1 m below the height limit, because the top metre is reserved for technical installations and railings."
+    },
+    {
+     "part": "Hus B, edges and ends",
+     "ring": [
+      [
+       10.6571277,
+       59.9473348
+      ],
+      [
+       10.6572477,
+       59.9472854
+      ],
+      [
+       10.6572185,
+       59.947207
+      ],
+      [
+       10.6570698,
+       59.9471692
+      ],
+      [
+       10.6568312,
+       59.9471403
+      ],
+      [
+       10.6566675,
+       59.9474728
+      ],
+      [
+       10.6569564,
+       59.9479356
+      ],
+      [
+       10.6569403,
+       59.9479381
+      ],
+      [
+       10.657035,
+       59.9480895
+      ],
+      [
+       10.6571678,
+       59.9480767
+      ],
+      [
+       10.6573061,
+       59.9479752
+      ],
+      [
+       10.6572026,
+       59.9478996
+      ],
+      [
+       10.6569343,
+       59.9474703
+      ],
+      [
+       10.6570105,
+       59.9473191
+      ]
+     ],
+     "top": 151.5,
+     "n": [
+      0,
+      146
+     ],
+     "planned": true,
+     "status": "Planned. Zoning adopted 18 November 2026",
+     "note": "Huseby Park, Hus B, edges and ends. Not built. Largest volume the adopted zoning plan allows, so the finished building may be smaller. Roof drawn 1 m below the height limit, because the top metre is reserved for technical installations and railings."
+    },
+    {
+     "part": "Hus B, main roof",
+     "ring": [
+      [
+       10.6572741,
+       59.9479519
+      ],
+      [
+       10.6572757,
+       59.947962
+      ],
+      [
+       10.6572382,
+       59.9479748
+      ],
+      [
+       10.6572497,
+       59.9479832
+      ],
+      [
+       10.6571653,
+       59.9480356
+      ],
+      [
+       10.6571151,
+       59.9480435
+      ],
+      [
+       10.6571005,
+       59.9480197
+      ],
+      [
+       10.6570464,
+       59.9480282
+      ],
+      [
+       10.6569661,
+       59.9478997
+      ],
+      [
+       10.656987,
+       59.9478947
+      ],
+      [
+       10.6569488,
+       59.9478336
+      ],
+      [
+       10.656927,
+       59.9478371
+      ],
+      [
+       10.6568723,
+       59.9477499
+      ],
+      [
+       10.6568943,
+       59.9477463
+      ],
+      [
+       10.6568261,
+       59.9476373
+      ],
+      [
+       10.6568046,
+       59.9476411
+      ],
+      [
+       10.6567515,
+       59.9475562
+      ],
+      [
+       10.6567731,
+       59.9475529
+      ],
+      [
+       10.6567215,
+       59.9474696
+      ],
+      [
+       10.6567271,
+       59.9474476
+      ],
+      [
+       10.6567664,
+       59.9473602
+      ],
+      [
+       10.656777,
+       59.9473616
+      ],
+      [
+       10.6568665,
+       59.9471879
+      ],
+      [
+       10.6569104,
+       59.9471936
+      ],
+      [
+       10.6569158,
+       59.9471831
+      ],
+      [
+       10.6570688,
+       59.9472029
+      ],
+      [
+       10.657027,
+       59.9472842
+      ],
+      [
+       10.657067,
+       59.9472894
+      ],
+      [
+       10.6570491,
+       59.9473242
+      ],
+      [
+       10.6570105,
+       59.9473191
+      ],
+      [
+       10.6569343,
+       59.9474703
+      ],
+      [
+       10.6572026,
+       59.9478996
+      ]
+     ],
+     "top": 154.9,
+     "n": [
+      0,
+      146
+     ],
+     "planned": true,
+     "status": "Planned. Zoning adopted 18 November 2026",
+     "note": "Huseby Park, Hus B, main roof. Not built. Largest volume the adopted zoning plan allows, so the finished building may be smaller. Roof drawn 1 m below the height limit, because the top metre is reserved for technical installations and railings."
+    },
+    {
+     "part": "Hus C, edges",
+     "ring": [
+      [
+       10.6575099,
+       59.9476282
+      ],
+      [
+       10.6572827,
+       59.9477762
+      ],
+      [
+       10.6574865,
+       59.947855
+      ],
+      [
+       10.657714,
+       59.947707
+      ]
+     ],
+     "top": 149.5,
+     "n": [
+      0,
+      146
+     ],
+     "planned": true,
+     "status": "Planned. Zoning adopted 18 November 2026",
+     "note": "Huseby Park, Hus C, edges. Not built. Largest volume the adopted zoning plan allows, so the finished building may be smaller. Roof drawn 1 m below the height limit, because the top metre is reserved for technical installations and railings."
+    },
+    {
+     "part": "Hus C, main roof",
+     "ring": [
+      [
+       10.6576477,
+       59.9477248
+      ],
+      [
+       10.6576722,
+       59.9477344
+      ],
+      [
+       10.6575529,
+       59.9478121
+      ],
+      [
+       10.6575286,
+       59.9478026
+      ],
+      [
+       10.6574818,
+       59.947833
+      ],
+      [
+       10.6573675,
+       59.947789
+      ],
+      [
+       10.657398,
+       59.9477692
+      ],
+      [
+       10.6573323,
+       59.9477437
+      ],
+      [
+       10.6574509,
+       59.9476667
+      ],
+      [
+       10.6574752,
+       59.9476758
+      ],
+      [
+       10.6575338,
+       59.9476375
+      ],
+      [
+       10.6576897,
+       59.9476976
+      ]
+     ],
+     "top": 153.0,
+     "n": [
+      0,
+      146
+     ],
+     "planned": true,
+     "status": "Planned. Zoning adopted 18 November 2026",
+     "note": "Huseby Park, Hus C, main roof. Not built. Largest volume the adopted zoning plan allows, so the finished building may be smaller. Roof drawn 1 m below the height limit, because the top metre is reserved for technical installations and railings."
+    },
+    {
+     "part": "Hus D, edges",
+     "ring": [
+      [
+       10.657634,
+       59.9475473
+      ],
+      [
+       10.6575099,
+       59.9476282
+      ],
+      [
+       10.657714,
+       59.947707
+      ],
+      [
+       10.6579266,
+       59.9475687
+      ],
+      [
+       10.6577224,
+       59.9474898
+      ]
+     ],
+     "top": 149.0,
+     "n": [
+      0,
+      146
+     ],
+     "planned": true,
+     "status": "Planned. Zoning adopted 18 November 2026",
+     "note": "Huseby Park, Hus D, edges. Not built. Largest volume the adopted zoning plan allows, so the finished building may be smaller. Roof drawn 1 m below the height limit, because the top metre is reserved for technical installations and railings."
+    },
+    {
+     "part": "Hus D, main roof",
+     "ring": [
+      [
+       10.6576897,
+       59.9476976
+      ],
+      [
+       10.65774,
+       59.9476649
+      ],
+      [
+       10.6577646,
+       59.9476742
+      ],
+      [
+       10.6578534,
+       59.9476166
+      ],
+      [
+       10.6578288,
+       59.9476072
+      ],
+      [
+       10.6579021,
+       59.9475593
+      ],
+      [
+       10.6577468,
+       59.9474993
+      ],
+      [
+       10.657629,
+       59.9475757
+      ],
+      [
+       10.6576051,
+       59.9475662
+      ],
+      [
+       10.6575565,
+       59.9475979
+      ],
+      [
+       10.6575806,
+       59.9476074
+      ],
+      [
+       10.6575343,
+       59.9476376
+      ]
+     ],
+     "top": 152.5,
+     "n": [
+      0,
+      146
+     ],
+     "planned": true,
+     "status": "Planned. Zoning adopted 18 November 2026",
+     "note": "Huseby Park, Hus D, main roof. Not built. Largest volume the adopted zoning plan allows, so the finished building may be smaller. Roof drawn 1 m below the height limit, because the top metre is reserved for technical installations and railings."
+    },
+    {
+     "part": "Hus E, edges",
+     "ring": [
+      [
+       10.6579266,
+       59.9475687
+      ],
+      [
+       10.6581383,
+       59.9474309
+      ],
+      [
+       10.6579326,
+       59.9473531
+      ],
+      [
+       10.6577224,
+       59.9474898
+      ]
+     ],
+     "top": 148.0,
+     "n": [
+      0,
+      146
+     ],
+     "planned": true,
+     "status": "Planned. Zoning adopted 18 November 2026",
+     "note": "Huseby Park, Hus E, edges. Not built. Largest volume the adopted zoning plan allows, so the finished building may be smaller. Roof drawn 1 m below the height limit, because the top metre is reserved for technical installations and railings."
+    },
+    {
+     "part": "Hus E, main roof",
+     "ring": [
+      [
+       10.6579021,
+       59.9475593
+      ],
+      [
+       10.6579495,
+       59.9475287
+      ],
+      [
+       10.6579736,
+       59.9475383
+      ],
+      [
+       10.6580616,
+       59.9474803
+      ],
+      [
+       10.6580379,
+       59.9474709
+      ],
+      [
+       10.6581137,
+       59.9474216
+      ],
+      [
+       10.6579567,
+       59.9473623
+      ],
+      [
+       10.6578394,
+       59.9474389
+      ],
+      [
+       10.6578154,
+       59.9474296
+      ],
+      [
+       10.6577703,
+       59.9474588
+      ],
+      [
+       10.6577941,
+       59.9474685
+      ],
+      [
+       10.6577468,
+       59.9474993
+      ]
+     ],
+     "top": 151.5,
+     "n": [
+      0,
+      146
+     ],
+     "planned": true,
+     "status": "Planned. Zoning adopted 18 November 2026",
+     "note": "Huseby Park, Hus E, main roof. Not built. Largest volume the adopted zoning plan allows, so the finished building may be smaller. Roof drawn 1 m below the height limit, because the top metre is reserved for technical installations and railings."
+    },
+    {
+     "part": "Hus F, edges",
+     "ring": [
+      [
+       10.6581383,
+       59.9474309
+      ],
+      [
+       10.6583412,
+       59.947299
+      ],
+      [
+       10.6581446,
+       59.9472228
+      ],
+      [
+       10.6580087,
+       59.9472131
+      ],
+      [
+       10.6579762,
+       59.9473247
+      ],
+      [
+       10.6579326,
+       59.9473531
+      ]
+     ],
+     "top": 147.5,
+     "n": [
+      0,
+      146
+     ],
+     "planned": true,
+     "status": "Planned. Zoning adopted 18 November 2026",
+     "note": "Huseby Park, Hus F, edges. Not built. Largest volume the adopted zoning plan allows, so the finished building may be smaller. Roof drawn 1 m below the height limit, because the top metre is reserved for technical installations and railings."
+    },
+    {
+     "part": "Hus F, main roof",
+     "ring": [
+      [
+       10.6581137,
+       59.9474216
+      ],
+      [
+       10.6581626,
+       59.9473898
+      ],
+      [
+       10.6581867,
+       59.9473996
+      ],
+      [
+       10.6582932,
+       59.9473303
+      ],
+      [
+       10.6582689,
+       59.9473207
+      ],
+      [
+       10.6582975,
+       59.947302
+      ],
+      [
+       10.6580965,
+       59.9472246
+      ],
+      [
+       10.6579918,
+       59.9472929
+      ],
+      [
+       10.6580102,
+       59.9473001
+      ],
+      [
+       10.6579797,
+       59.9473201
+      ],
+      [
+       10.6580065,
+       59.9473304
+      ],
+      [
+       10.6579567,
+       59.9473623
+      ]
+     ],
+     "top": 151.0,
+     "n": [
+      0,
+      146
+     ],
+     "planned": true,
+     "status": "Planned. Zoning adopted 18 November 2026",
+     "note": "Huseby Park, Hus F, main roof. Not built. Largest volume the adopted zoning plan allows, so the finished building may be smaller. Roof drawn 1 m below the height limit, because the top metre is reserved for technical installations and railings."
+    }
+   ],
+   "method": "Plain volumes only. Outlines are the building limits and height limits in the adopted zoning map, placed with its own EUREF89 / UTM 32 grid. All 133 corners of the property boundaries on the map match Kartverket's within 2.1 cm. Heights are NN2000. Drawn 1 m below each limit, because section 2.2 reserves the top metre for technical installations, parapets and railings. No illustration or facade was used.",
+   "sources": [
+    "Oslo bystyre, case 341/26, 18 November 2026 (zoning adopted)",
+    "Zoning map PBE-2025/06867-1, revised 11 June 2026, and its regulations (eInnsyn, Byrådssak 182/2026, attachments 8 and 9)",
+    "Kartverket, property boundaries 32/488 and 32/991 (CC BY 4.0, position check)"
+   ]
+  },
+  {
+   "name": "Huseby Park, second cleared outline",
+   "date": "2026-12-30",
+   "plot": [
+    [
+     10.6577854,
+     59.9472067
+    ],
+    [
+     10.6578051,
+     59.9471138
+    ],
+    [
+     10.6581659,
+     59.9471336
+    ],
+    [
+     10.6581462,
+     59.9472254
+    ]
+   ]
   }
  ]
 }
