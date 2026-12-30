@@ -27,6 +27,15 @@ The squares follow the standard web map grid at zoom 15. The name of a tile chan
 
 The files are made by [`build_tiles.py`](https://github.com/VirtualNorway/VirtualNorway/blob/main/demo/tools/build_tiles.py). **Do not edit them by hand.** [How to add more of Oslo](https://github.com/VirtualNorway/VirtualNorway/blob/main/demo/README.md#add-more-of-oslo). Generated files are in Git only for this test. Later they will be built and published without being stored here.
 
+## Corrections
+
+[`changes.json`](changes.json) holds corrections that the builder applies every time: buildings newer than the map data, and outlines that are wrong. Each entry names its public sources. A corrected building has a status `s` and a note `t` in its tile.
+
+| Correction | Date |
+|---|---|
+| Nye Røa senter, under construction: plain volume from the municipality's approval. The demolished petrol station is removed | 2026-12-30 |
+| Existing Røa senter and its neighbours: ten parts with measured roof heights instead of one lump | 2026-12-30 |
+
 ## Known weaknesses
 
 - Outlines are detected from images by a computer. Some buildings are missing, merged or slightly shifted.

@@ -1,0 +1,592 @@
+{
+ "about": "Corrections to the generated map, applied by build_tiles.py each time it builds. Every entry needs a public source.",
+ "changes": [
+  {
+   "name": "Nye Røa senter",
+   "date": "2026-12-30",
+   "plot": [
+    [
+     10.6436354,
+     59.9479284
+    ],
+    [
+     10.6441068,
+     59.9478675
+    ],
+    [
+     10.6441191,
+     59.9478659
+    ],
+    [
+     10.644116,
+     59.9478536
+    ],
+    [
+     10.644057,
+     59.9476204
+    ],
+    [
+     10.6440492,
+     59.9475893
+    ],
+    [
+     10.6436062,
+     59.9476175
+    ],
+    [
+     10.6435886,
+     59.947619
+    ],
+    [
+     10.6435711,
+     59.947621
+    ],
+    [
+     10.643554,
+     59.9476236
+    ],
+    [
+     10.6435373,
+     59.9476267
+    ],
+    [
+     10.643521,
+     59.9476304
+    ],
+    [
+     10.6435052,
+     59.9476347
+    ],
+    [
+     10.64349,
+     59.9476394
+    ],
+    [
+     10.6434755,
+     59.9476447
+    ],
+    [
+     10.6434618,
+     59.9476504
+    ],
+    [
+     10.6434488,
+     59.9476566
+    ],
+    [
+     10.6434408,
+     59.9476609
+    ],
+    [
+     10.6434331,
+     59.9476653
+    ],
+    [
+     10.6434258,
+     59.9476699
+    ],
+    [
+     10.6434154,
+     59.9476774
+    ],
+    [
+     10.6434059,
+     59.9476852
+    ],
+    [
+     10.6433976,
+     59.9476933
+    ],
+    [
+     10.6433903,
+     59.9477017
+    ],
+    [
+     10.6433842,
+     59.9477103
+    ],
+    [
+     10.6433793,
+     59.9477191
+    ],
+    [
+     10.6433756,
+     59.947728
+    ],
+    [
+     10.643373,
+     59.947737
+    ],
+    [
+     10.6433718,
+     59.9477461
+    ],
+    [
+     10.6433717,
+     59.9477553
+    ],
+    [
+     10.6433729,
+     59.9477644
+    ],
+    [
+     10.6433753,
+     59.9477734
+    ],
+    [
+     10.6433789,
+     59.9477824
+    ],
+    [
+     10.6434593,
+     59.947951
+    ],
+    [
+     10.6436354,
+     59.9479284
+    ]
+   ],
+   "outlines": [
+    {
+     "at": [
+      10.6445827,
+      59.9482496
+     ],
+     "ring": null,
+     "why": "The detected outline joined three buildings and the demolished petrol station. They are listed separately below."
+    }
+   ],
+   "buildings": [
+    {
+     "ring": [
+      [
+       10.643625,
+       59.9479297
+      ],
+      [
+       10.6435522,
+       59.9477868
+      ],
+      [
+       10.6435449,
+       59.9477588
+      ],
+      [
+       10.6435513,
+       59.9477307
+      ],
+      [
+       10.6435709,
+       59.9477043
+      ],
+      [
+       10.6436026,
+       59.9476809
+      ],
+      [
+       10.6436445,
+       59.9476621
+      ],
+      [
+       10.6436943,
+       59.9476489
+      ],
+      [
+       10.6437489,
+       59.9476421
+      ],
+      [
+       10.6440576,
+       59.9476228
+      ],
+      [
+       10.6441151,
+       59.9478534
+      ],
+      [
+       10.6441062,
+       59.9478677
+      ]
+     ],
+     "top": 164.5,
+     "n": [
+      301477427,
+      311
+     ],
+     "status": "Under construction, planned to open in autumn 2027",
+     "note": "Plain volume. Height from the municipality's approval of 8 October 2026. The outline is constructed from the property boundary and approved distances to the roads. The planned homes on top of the existing centre are not shown."
+    }
+   ],
+   "method": "Plain volume only. East and north sides follow Kartverket's property boundary 12/445. West side 17.4 m from the middle of Vækerøveien, south side 11.8 m from the middle of Griniveien, as in the approved site plan. The corner is rounded with an estimated radius of 13 m. Highest roof edge at 164.5 m; taken as NN2000, because the approved street level then matches Kartverket's terrain within about 0.1 m. Compared with the approved south, west and north elevations, the length and width agree within about 1.5 m. No drawing was copied.",
+   "sources": [
+    "Oslo kommune, Plan- og bygningsetaten, case 2025/12376, document 32 (8 October 2026)",
+    "Zoning plan S-4110, field A6 (22 September 2004)",
+    "Kartverket, property boundary 12/445 (CC BY 4.0)",
+    "Statens vegvesen, NVDB road centre lines (NLOD)",
+    "https://roasenter.no/byggenytt/ (opening)"
+   ]
+  },
+  {
+   "name": "Existing Røa senter and its neighbours",
+   "date": "2026-12-30",
+   "buildings": [
+    {
+     "part": "Centre, main block",
+     "ring": [
+      [
+       10.6436354,
+       59.9479284
+      ],
+      [
+       10.6440409,
+       59.9478799
+      ],
+      [
+       10.6441704,
+       59.9481523
+      ],
+      [
+       10.6441251,
+       59.9481577
+      ],
+      [
+       10.6441372,
+       59.948183
+      ],
+      [
+       10.6441633,
+       59.9481799
+      ],
+      [
+       10.6442334,
+       59.9483274
+      ],
+      [
+       10.6442873,
+       59.9483247
+      ],
+      [
+       10.6442944,
+       59.9483395
+      ],
+      [
+       10.6442738,
+       59.9483466
+      ],
+      [
+       10.6442916,
+       59.9483879
+      ],
+      [
+       10.6438799,
+       59.9484389
+      ],
+      [
+       10.6437786,
+       59.9482259
+      ],
+      [
+       10.6438291,
+       59.9482199
+      ],
+      [
+       10.6438171,
+       59.9481945
+      ],
+      [
+       10.6437649,
+       59.9482008
+      ]
+     ],
+     "top": 163.0,
+     "n": [
+      81254257,
+      321
+     ],
+     "note": "Centre, main block. Outline from the property boundary, roof height measured in Kartverket's surface model. Façades are not shown."
+    },
+    {
+     "part": "Centre, plant room",
+     "ring": [
+      [
+       10.6440034,
+       59.9482073
+      ],
+      [
+       10.6440695,
+       59.9481994
+      ],
+      [
+       10.6441173,
+       59.9482998
+      ],
+      [
+       10.6440511,
+       59.9483077
+      ]
+     ],
+     "top": 166.1,
+     "n": [
+      81254257,
+      321
+     ],
+     "note": "Centre, plant room. Outline from the property boundary, roof height measured in Kartverket's surface model. Façades are not shown."
+    },
+    {
+     "part": "Centre, roof unit",
+     "ring": [
+      [
+       10.6438257,
+       59.9480579
+      ],
+      [
+       10.6439963,
+       59.9480375
+      ],
+      [
+       10.6440066,
+       59.9480593
+      ],
+      [
+       10.6438361,
+       59.9480797
+      ]
+     ],
+     "top": 165.0,
+     "n": [
+      81254257,
+      321
+     ],
+     "note": "Centre, roof unit. Outline from the property boundary, roof height measured in Kartverket's surface model. Façades are not shown."
+    },
+    {
+     "part": "Centre, lower part to the east",
+     "ring": [
+      [
+       10.6440409,
+       59.9478799
+      ],
+      [
+       10.6441088,
+       59.9478718
+      ],
+      [
+       10.6442283,
+       59.9481232
+      ],
+      [
+       10.6441604,
+       59.9481313
+      ]
+     ],
+     "top": 156.6,
+     "n": [
+      81254257,
+      321
+     ],
+     "note": "Centre, lower part to the east. Outline from the property boundary, roof height measured in Kartverket's surface model. Façades are not shown."
+    },
+    {
+     "part": "Eastern building, main block",
+     "ring": [
+      [
+       10.6443813,
+       59.9477553
+      ],
+      [
+       10.6447188,
+       59.9477145
+      ],
+      [
+       10.6449586,
+       59.9482146
+      ],
+      [
+       10.6446211,
+       59.9482553
+      ]
+     ],
+     "top": 161.8,
+     "n": [
+      80833830,
+      143
+     ],
+     "note": "Eastern building, main block. Outline from the property boundary, roof height measured in Kartverket's surface model. Façades are not shown."
+    },
+    {
+     "part": "Eastern building, roof unit",
+     "ring": [
+      [
+       10.6446814,
+       59.9481585
+      ],
+      [
+       10.644751,
+       59.9481501
+      ],
+      [
+       10.644774,
+       59.9481981
+      ],
+      [
+       10.6447044,
+       59.9482065
+      ]
+     ],
+     "top": 165.0,
+     "n": [
+      80833830,
+      143
+     ],
+     "note": "Eastern building, roof unit. Outline from the property boundary, roof height measured in Kartverket's surface model. Façades are not shown."
+    },
+    {
+     "part": "Eastern building, lower part",
+     "ring": [
+      [
+       10.6447193,
+       59.9477154
+      ],
+      [
+       10.6448149,
+       59.9477039
+      ],
+      [
+       10.6450543,
+       59.948203
+      ],
+      [
+       10.6449586,
+       59.9482146
+      ]
+     ],
+     "top": 153.5,
+     "n": [
+      80833830,
+      143
+     ],
+     "note": "Eastern building, lower part. Outline from the property boundary, roof height measured in Kartverket's surface model. Façades are not shown."
+    },
+    {
+     "part": "Eastern building, north wing",
+     "ring": [
+      [
+       10.6443958,
+       59.9480886
+      ],
+      [
+       10.6445332,
+       59.9480721
+      ],
+      [
+       10.6446211,
+       59.9482553
+      ],
+      [
+       10.6448386,
+       59.9482291
+      ],
+      [
+       10.644903,
+       59.9483635
+      ],
+      [
+       10.6445477,
+       59.9484054
+      ]
+     ],
+     "top": 159.1,
+     "n": [
+      80833830,
+      143
+     ],
+     "note": "Eastern building, north wing. Outline from the property boundary, roof height measured in Kartverket's surface model. Façades are not shown."
+    },
+    {
+     "part": "Row along Griniveien",
+     "ring": [
+      [
+       10.6440662,
+       59.9476574
+      ],
+      [
+       10.6447954,
+       59.9476097
+      ],
+      [
+       10.6448274,
+       59.9476801
+      ],
+      [
+       10.6448046,
+       59.9476824
+      ],
+      [
+       10.6448152,
+       59.9477035
+      ],
+      [
+       10.6447118,
+       59.9477154
+      ],
+      [
+       10.6443827,
+       59.9477551
+      ],
+      [
+       10.6443337,
+       59.9477609
+      ],
+      [
+       10.6443379,
+       59.9477778
+      ],
+      [
+       10.6441,
+       59.9477927
+      ]
+     ],
+     "top": 159.3,
+     "n": [
+      300557038,
+      142
+     ],
+     "note": "Row along Griniveien. Outline from the property boundary, roof height measured in Kartverket's surface model. Façades are not shown."
+    },
+    {
+     "part": "Row along Griniveien, front",
+     "ring": [
+      [
+       10.6441128,
+       59.9476201
+      ],
+      [
+       10.644743,
+       59.9475804
+      ],
+      [
+       10.6447513,
+       59.9476134
+      ],
+      [
+       10.6441212,
+       59.9476539
+      ]
+     ],
+     "top": 156.8,
+     "n": [
+      300557038,
+      142
+     ],
+     "note": "Row along Griniveien, front. Outline from the property boundary, roof height measured in Kartverket's surface model. Façades are not shown."
+    }
+   ],
+   "method": "Outlines follow Kartverket's property boundaries, which run along the walls here. Parts and roof heights were read from the 1 m surface model. Steps between parts are accurate to about 1 m.",
+   "sources": [
+    "Kartverket, property boundaries 12/780, 12/781 and 12/782 (CC BY 4.0)",
+    "Kartverket, DOM1 and DTM1 (CC BY 4.0)",
+    "Kartverket, building points (CC BY 4.0)"
+   ]
+  }
+ ]
+}
