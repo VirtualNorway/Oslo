@@ -1,0 +1,195 @@
+{
+ "about": "Colours of real buildings, simplified by eye from photos. The builder gives them to the buildings with these numbers in Kartverket's register, or to the building at a point. No photo is copied into the map.",
+ "fields": "wall and roof are colours; ends is the short ends when they differ. A stripe is [metres below the roof edge, metres below the roof edge, colour], and every repeats the stripes for each floor. Stripes show where windows and balconies are, not how many there are. Floor heights and stripe sizes are estimates.",
+ "credit": "Photos used with the photographer's permission.",
+ "date": "2026-12-30",
+ "looks": [
+  {
+   "name": "Orrebakken borettslag",
+   "photo": "https://setrabrl.no/area/otherhousing/",
+   "numbers": [80708254, 80708262, 80708270, 80708289, 80708297, 80708300, 80708319, 80708327, 80708335, 80708343, 80708351, 80708378, 80708386],
+   "wall": "#f2f1ec",
+   "ends": "#bd7152",
+   "roof": "#54555a",
+   "every": 2.75,
+   "stripes": [[0.35, 1.75, "#656c76"]]
+  },
+  {
+   "name": "Jarbakken borettslag",
+   "photo": "https://setrabrl.no/area/otherhousing/",
+   "numbers": [80708181, 80708203, 80708211, 80708238],
+   "wall": "#eff1f0",
+   "ends": "#c17a57",
+   "roof": "#4e4f55",
+   "every": 2.75,
+   "stripes": [[0.35, 1.75, "#7f8c94"]]
+  },
+  {
+   "name": "Meklenborg borettslag",
+   "photo": "https://setrabrl.no/area/otherhousing/",
+   "numbers": [80684126, 80698658, 80752458, 80752741, 80752768, 81274843, 81274940, 81274959, 81274991, 81275327, 81675988],
+   "wall": "#c9c4b6",
+   "ends": "#c4bdac",
+   "roof": "#636a74",
+   "every": 2.75,
+   "stripes": [[0.35, 1.75, "#646a72"]]
+  },
+  {
+   "name": "Kollektivet borettslag, low block",
+   "photo": "https://setrabrl.no/area/otherhousing/",
+   "numbers": [80711824],
+   "wall": "#ece7d6",
+   "ends": "#bfd3ea",
+   "roof": "#505055",
+   "every": 2.75,
+   "stripes": [[0.35, 1.75, "#8a93a0"]]
+  },
+  {
+   "name": "Kollektivet borettslag, towers",
+   "photo": "https://setrabrl.no/area/otherhousing/",
+   "numbers": [80711875, 80711883],
+   "wall": "#c3d6ee",
+   "roof": "#505055"
+  },
+  {
+   "name": "Hovseterveien 88",
+   "photo": "https://setrabrl.no/area/kindergardenschools/schools/",
+   "numbers": [80711867],
+   "wall": "#e6e6e2",
+   "roof": "#6a6c70"
+  },
+  {
+   "name": "Landingsveien 12",
+   "photo": "https://setrabrl.no/area/kindergardenschools/schools/",
+   "numbers": [300465350],
+   "wall": "#f4f4f2",
+   "roof": "#8f9193"
+  },
+  {
+   "name": "Voksenhagen borettslag",
+   "photo": "https://setrabrl.no/area/otherhousing/",
+   "numbers": [300137127, 300137164, 300137208, 300137470, 300137483, 300137500, 300137526, 300137537, 300137552, 300137592, 300137926, 300137930, 300137954, 300137963],
+   "wall": "#f7f7f5",
+   "roof": "#9a9ea4"
+  },
+  {
+   "name": "Voksen school",
+   "photo": "https://setrabrl.no/area/kindergardenschools/schools/",
+   "numbers": [81254907, 300163591, 81254923, 81254915],
+   "wall": "#f1e4bf",
+   "roof": "#4d5056"
+  },
+  {
+   "name": "Voksen school, sports hall",
+   "photo": "https://setrabrl.no/area/kindergardenschools/schools/",
+   "numbers": [300099208],
+   "wall": "#4a4e55",
+   "roof": "#969ca3"
+  },
+  {
+   "name": "Hovseter school",
+   "photo": "https://setrabrl.no/area/kindergardenschools/schools/",
+   "numbers": [80706995],
+   "wall": "#ccd6df",
+   "roof": "#45474c",
+   "every": 3.4,
+   "stripes": [[1.0, 2.3, "#8a6452"]]
+  },
+  {
+   "name": "Hovseter school, roof storey",
+   "photo": "https://setrabrl.no/area/kindergardenschools/schools/",
+   "wall": "#ccd6df",
+   "roof": "#45474c"
+  },
+  {
+   "name": "Hovseter school, sports hall",
+   "photo": "https://setrabrl.no/area/kindergardenschools/schools/",
+   "numbers": [80714130],
+   "wall": "#bcc7c8",
+   "roof": "#43454a"
+  },
+  {
+   "name": "Hovseter school, red building",
+   "photo": "https://setrabrl.no/area/kindergardenschools/schools/",
+   "wall": "#a2513a",
+   "roof": "#8f8467"
+  },
+  {
+   "name": "Huseby school",
+   "photo": "https://setrabrl.no/area/kindergardenschools/schools/",
+   "numbers": [80073127],
+   "wall": "#f1e0b4",
+   "roof": "#cc7048"
+  },
+  {
+   "name": "Persbråten school",
+   "photo": "https://setrabrl.no/area/kindergardenschools/schools/",
+   "numbers": [81798087],
+   "wall": "#efede8",
+   "roof": "#505157"
+  },
+  {
+   "name": "Røa senter, main block",
+   "photo": "https://setrabrl.no/area/shoppinganddining/shopping/",
+   "wall": "#b56247",
+   "roof": "#94989a",
+   "stripes": [[0, 0.9, "#d6d7d5" ], [ 0.9, 2.9, "#7a8893" ], [ 4.7, 6.5, "#68737c" ], [ 7.4, 8.7, "#dcdedd" ], [ 8.7, 12.6, "#4d545b"]]
+  },
+  {
+   "name": "Røa senter, roof units",
+   "photo": "https://setrabrl.no/area/shoppinganddining/shopping/",
+   "wall": "#858c91",
+   "roof": "#94989a"
+  },
+  {
+   "name": "Vækerøveien 209",
+   "photo": "https://setrabrl.no/area/shoppinganddining/shopping/",
+   "numbers": [81809771],
+   "wall": "#e2cc9c",
+   "roof": "#7d7f81"
+  },
+  {
+   "name": "Samfunnshus Vest",
+   "photo": "https://setrabrl.no/area/shoppinganddining/shopping/",
+   "numbers": [81254435],
+   "wall": "#8a5040",
+   "roof": "#5c5d61",
+   "every": 3.7,
+   "stripes": [[0, 0.8, "#44474c" ], [ 0.8, 2.4, "#8fa2b0"]]
+  },
+  {
+   "name": "Røa torg, glass pavilion",
+   "photo": "https://setrabrl.no/area/shoppinganddining/shopping/",
+   "at": [[10.6432863, 59.9466381 ]],
+   "wall": "#56666a",
+   "roof": "#a5b9c1"
+  },
+  {
+   "name": "Røa torg, apartment buildings",
+   "photo": "https://setrabrl.no/area/shoppinganddining/shopping/",
+   "numbers": [300646196, 300646198],
+   "wall": "#c0b6ab",
+   "roof": "#7d7e80"
+  },
+  {
+   "name": "Bogstad farm, main building",
+   "photo": "https://setrabrl.no/area/outdoor/bogstadvannet/",
+   "numbers": [80960816],
+   "wall": "#edc36a",
+   "roof": "#45464b"
+  },
+  {
+   "name": "Bogstad farm, wings around the yard",
+   "photo": "https://setrabrl.no/area/outdoor/bogstadvannet/",
+   "at": [[10.6266186, 59.9718543]],
+   "wall": "#edc36a",
+   "roof": "#45464b"
+  },
+  {
+   "name": "Røa X",
+   "source": "Byggeindustrien 11/2026: light-coloured brick",
+   "wall": "#d9cfbf",
+   "roof": "#8b8d8c"
+  }
+ ]
+}

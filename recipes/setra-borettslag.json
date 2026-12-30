@@ -15,7 +15,7 @@
  "assumptions": [
   "Floor height 2.65 m: the value that gives the same ground floor height, 2.9-3.0 m, in all five blocks.",
   "Horizontal positions of windows are estimated from photos, within about 0.5 m. Balcony depth is 1.8 m on the low blocks and 2.0 m on the others.",
-  "Number 84: no photo of the east side or the north end. Windows on the east side are guessed, and the north end is left blank.",
+  "Number 84: a drone photo from the south shows the south end and the east side, with windows at the south end and beside the northern balconies. The other windows on the east side are hidden behind the balcony screens and are guessed. No photo of the north end, which is left blank.",
   "Number 68: the north half of the east side is assumed to follow the same rhythm as the south half.",
   "Doors stand at the address points. Ground floor windows are approximate."
  ],
@@ -69,7 +69,7 @@
     "windows": [["wide", 17.25], ["wide", 5.3], ["wide", 2.6], ["wide", -5.65], ["wide", -17.95]],
     "ground": [["door", -6.6], ["low", -14], ["low", -10.5], ["low", -2], ["low", 4], ["low", 9], ["low", 13]]
    },
-   "south": {"windows": [["small", -4.6], ["small", 4.6]], "ground": [["shop", -5]]},
+   "south": {"windows": [["small", -4.6], ["tall", 0.0], ["tall", 1.05], ["small", 5.0]], "ground": [["shop", -5]]},
    "stair": {"at": [-20.2, -0.9], "radius": 1.15},
    "on_roof": [[0.05, 5.25, 0, 8.7, 1.0, 3.2]]},
   {"name": "Hovseterveien 68", "n": [80752288, 143], "origin": [592335.6, 6646946.9], "bearing": 32.23, "top": 171.26,

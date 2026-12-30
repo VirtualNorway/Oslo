@@ -21,8 +21,9 @@ The squares follow the standard web map grid at zoom 15. The name of a tile chan
 |---|---|
 | `heights` | Terrain in centimetres above sea level (NN2000), 131 × 131 points from the south-west, including one row outside each edge. Each number is the change from the one before; the first in each row is the change from the first in the row before |
 | `cover` | Forest around each terrain point, 0–9 |
-| `buildings` | Outline `p` in metres east and north of the tile's middle, ground height `g`, wall height `h`, ridge height `r`, building number and type code `n`. A building with a recipe also has its parts in `d` |
+| `buildings` | Outline `p` in metres east and north of the tile's middle, ground height `g`, wall height `h`, ridge height `r`, building number and type code `n`. A building with a recipe also has its parts in `d`, and one with real colours has them in `l` |
 | `roads` | Kind (0 road, 1 path), estimated width, centre line |
+| `plans` | Planned routes: width and line. Only in tiles that have one |
 | `trees` | East, north and height in decimetres |
 
 The files are made by [`build_tiles.py`](https://github.com/VirtualNorway/VirtualNorway/blob/main/demo/tools/build_tiles.py). **Do not edit them by hand.** [How to add more of Oslo](https://github.com/VirtualNorway/VirtualNorway/blob/main/demo/README.md#add-more-of-oslo). Generated files are in Git only for this test. Later they will be built and published without being stored here.
@@ -37,6 +38,13 @@ The files are made by [`build_tiles.py`](https://github.com/VirtualNorway/Virtua
 | Existing Røa senter and its neighbours: ten parts with measured roof heights instead of one lump | 2026-12-30 |
 | Huseby Park, planned: plain volumes from the zoning plan adopted 18 November 2026. The old boarding school is removed | 2026-12-30 |
 | Shop beside Hovseterveien 68: separated from the apartment building | 2026-12-30 |
+| Røa X: four new apartment blocks, plain volumes from measured heights | 2026-12-30 |
+| Hovseter school, new building: whole shape instead of a strip | 2026-12-30 |
+| Røa tunnel, planned: two of the routes being studied. The route is not decided | 2026-12-30 |
+
+## Colours
+
+[`colours.json`](colours.json) gives buildings simplified real colours, with a link to the page of each photo. The photos are used with the photographer's permission and are not copied. All other buildings are coloured by type.
 
 ## Recipes
 
@@ -50,7 +58,7 @@ A file in [`recipes/`](recipes/) describes buildings by floors, windows, balconi
 
 - Outlines are detected from images by a computer. Some buildings are missing, merged or slightly shifted.
 - Roofs are flat or simple pitched roofs, estimated from 1 m height data.
-- Building colours show the type of building, except where there is a recipe. Trees have one generic shape.
+- Building colours show the type of building, except where there is a recipe or an entry in `colours.json`. Trees have one generic shape.
 - The T-bane line, lakes, streams, bridges and fences are missing.
 - Some properties are left empty.
 
