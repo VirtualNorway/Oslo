@@ -2,36 +2,44 @@
 
 Oslo's buildings and map data for [Virtual Norway](https://github.com/VirtualNorway/VirtualNorway), an open 3D reconstruction of Norway.
 
-**[Open the Røa demo](https://virtualnorway.github.io/VirtualNorway/)**
+**[Open the Oslo demo](https://virtualnorway.github.io/VirtualNorway/)**
 
-> **Status: first test.** This repository holds generated data for 2 × 2 km around Røa and Hovseter. No building has been modelled by hand yet, and there are no permanent building IDs.
+> **Status: first test.** This repository holds generated data for 16 km² of western Oslo, from Bogstad to Makrellbekken. No building has been modelled by hand yet, and there are no permanent building IDs.
 
 ## How it fits together
 
 This repository publishes only data. The viewer, tools and rules are in [VirtualNorway](https://github.com/VirtualNorway/VirtualNorway), and the viewer reads the files from here. [Why it is split this way](https://github.com/VirtualNorway/VirtualNorway/blob/main/docs/decisions/ADR-0015-repository.md).
 
-| File in `site/roa/` | Content |
+| File in `site/` | Content |
 |---|---|
-| `meta.json` | Origin (latitude, longitude), size, lowest height, and results of the build |
-| `terrain.bin` | Heights every 5 m, in centimetres above the lowest height; unsigned 16-bit, south to north |
-| `buildings.json` | Outline `p` in metres east and north, ground height `g`, wall height `h`, ridge height `r`, building number and type code `n` |
-| `roads.json` | Kind (0 road, 1 path), estimated width, centre line |
-| `trees.bin` | East, north and height in decimetres; signed 16-bit |
+| `world.json` | The region's origin and a list of all tiles |
+| `tiles/15-{x}-{y}.{version}.json` | Everything in one square of about 611 m |
 
-The files are made by [`build_data.py`](https://github.com/VirtualNorway/VirtualNorway/blob/main/demo/tools/build_data.py). **Do not edit them by hand.** Generated files are in Git only for this test. Later they will be built and published without being stored here.
+The squares follow the standard web map grid at zoom 15. The name of a tile changes with its content, so visitors never mix old and new data.
+
+| In a tile | Content |
+|---|---|
+| `heights` | Terrain in centimetres above sea level (NN2000), 131 × 131 points from the south-west, including one row outside each edge. Each number is the change from the one before; the first in each row is the change from the first in the row before |
+| `cover` | Forest around each terrain point, 0–9 |
+| `buildings` | Outline `p` in metres east and north of the tile's middle, ground height `g`, wall height `h`, ridge height `r`, building number and type code `n` |
+| `roads` | Kind (0 road, 1 path), estimated width, centre line |
+| `trees` | East, north and height in decimetres |
+
+The files are made by [`build_tiles.py`](https://github.com/VirtualNorway/VirtualNorway/blob/main/demo/tools/build_tiles.py). **Do not edit them by hand.** [How to add more of Oslo](https://github.com/VirtualNorway/VirtualNorway/blob/main/demo/README.md#add-more-of-oslo). Generated files are in Git only for this test. Later they will be built and published without being stored here.
 
 ## Known weaknesses
 
 - Outlines are detected from images by a computer. Some buildings are missing, merged or slightly shifted.
 - Roofs are flat or simple pitched roofs, estimated from 1 m height data.
 - Building colours show the type of building. Trees have one generic shape.
-- The T-bane line, streams, bridges and fences are missing.
+- The T-bane line, lakes, streams, bridges and fences are missing.
+- Some properties are left empty.
 
 ## Sources
 
 | Data | Source | Licence |
 |---|---|---|
-| Terrain and surface heights (DTM1, DOM1), building points | © [Kartverket](https://www.kartverket.no/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Terrain and surface heights (DTM1, DOM1), building points, municipal border | © [Kartverket](https://www.kartverket.no/) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Building outlines | [Microsoft Global ML Building Footprints](https://github.com/microsoft/GlobalMLBuildingFootprints) | [CDLA-Permissive-2.0](site/licences/CDLA-Permissive-2.0.txt) |
 | Roads and paths | Contains data under the Norwegian licence for Open Government data (NLOD) distributed by Statens vegvesen | [NLOD](https://data.norge.no/nlod/en/2.0) |
 
